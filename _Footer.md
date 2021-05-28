@@ -1,0 +1,1 @@
+© 2021 Todos os direitos são reservados. $DConvertido é o projeto desenvolvido para fornecer uma opção melhor no mercado para conversão de moedas.
