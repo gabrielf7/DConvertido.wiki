@@ -8,4 +8,6 @@ Informamos que esse repositório é destinado a conclusão de um trabalho em gru
   1. _"[João Gabriel](https://github.com/gabrielf7)"_,
   2. _"[Clesio Rodrigues](https://github.com/clesiocrc)"_,
   3. _"[Tallys Silva](https://github.com/tllystroller)"_,
+  4. _"[Thalisson Dias](https://github.com/ThalissonDias)"_,
+
 
