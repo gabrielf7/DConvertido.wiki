@@ -5,8 +5,7 @@ Informamos que esse repositório é destinado a conclusão de um trabalho em gru
 ##### | _"Professor(a)": "[Antonia Vanessa Dias Araujo](https://github.com/AntoniaVanessa)",_
 ##### | _"Membros":_
 
-  1. "[João Gabriel](https://github.com/gabrielf7)",
-  2. "[Clesio Rodrigues](https://github.com/clesiocrc)",
-  3. "[Tallys Silva](https://github.com/tllystroller)",
-
+  1. _"[João Gabriel](https://github.com/gabrielf7)"_,
+  2. _"[Clesio Rodrigues](https://github.com/clesiocrc)"_,
+  3. _"[Tallys Silva](https://github.com/tllystroller)"_,
 
