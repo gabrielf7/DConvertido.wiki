@@ -1,7 +1,7 @@
 Ao analisar padrões de projetos encontrado no mercado, foi escolhido um padrão de cada modelo criacional, estrutural e comportamental, que se encaixam com a proposta desse projeto. 
 
 ### Modelo Criacional
-O primeiro é utilizado para separar vários componentes de um objeto complexo, que serve como passo a passo de criação desse objeto, facilitando o uso dele quando temos cenários similares e com o mesmo requisito, que chamamos ele de Builder. A seguir temos o link de acesso da explicação desse modelo:
+O primeiro é utilizado para separar vários componentes de um objeto complexo, que serve como passo a passo de criação desse objeto, facilitando o uso dele quando temos cenários similares e com o mesmo requisito, que chamamos ele de Builder. A seguir temos o link de acesso da nossa versão usando esse modelo:
 
 * [Builder](https://github.com/gabrielf7/DConvertido/wiki/Padr%C3%A3o-de-Projeto-Builder-(Modelo-Criacional))
 
