@@ -9,7 +9,7 @@ Logo abaixo temos alguns recursos que aplicação se propõem a trazer:
 - [x] Campo para selecionar a moeda e o par.
 - [x] Campo para visualizar o valor convertido.
 - [x] Campo para visualizar o resumo das informações dos pares.
-- [ ] Fornecer a análise de mercado.
+- [ ] Fornecer a análise de mercado com gráficos.
 
 (Obs: Aqueles com "x" são os que já foram implementados).
 
