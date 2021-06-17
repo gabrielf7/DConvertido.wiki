@@ -1,7 +1,3 @@
-<div align="right">
-  <h3>Autor: João Gabriel</h3>
-</div>
-
 Ao utilizar os padrões de projetos notamos como trabalhar com as etapas de construção de objetos, principalmente, para discernir como vai ser implementado pela aplicação no decorrer do seu desenvolvimento. Contudo, foi sentido a dificuldade de conciliar os diferentes modelos de padrões, por isso selecionamos bem cada um que vai se encaixar com a proposta da aplicação, onde irá entregar a melhor performance para o produto final. 
 
 ## Análises dos padrões
