@@ -11,5 +11,5 @@ Logo abaixo temos alguns recursos que aplicação se propõem a trazer:
 - [x] Campo para visualizar o resumo das informações dos pares.
 - [ ] Fornecer a análise de mercado com gráficos.
 
-(Obs: Aqueles com "x" são os que já foram implementados).
+(Obs: Aqueles com :heavy_check_mark: são os que já foram implementados).
 
